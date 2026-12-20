@@ -1,0 +1,1 @@
+AutoInstall SSL for cPanel - documentation for version 4.0.x. [Quick Start](Quick-Start) | [Best Practices](Best-Practices) | [Troubleshooting](Troubleshooting) | [Source on GitHub](https://github.com/thestores/autoinstallssl-cpanel)
