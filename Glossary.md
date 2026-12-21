@@ -22,4 +22,4 @@
 | **Trace ID** | A short code on every logged call and problem. Give it to support. |
 | **Test mode** | Tokens that have a test environment are checked against it; certificates are not trusted by browsers. |
 | **Feature** | The cPanel feature *AutoInstall SSL*, switched on or off per feature list in Feature Manager. |
-| **3.x** | The earlier AutoInstall SSL for cPanel, replaced by 4.0.2. |
+| **3.x** | The earlier AutoInstall SSL for cPanel, replaced by 4.1.0. |

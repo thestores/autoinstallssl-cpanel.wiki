@@ -15,7 +15,7 @@ Your server's own PHP version for websites does not matter: the plugin always ru
 
 ## Servers older than cPanel 134
 
-AutoInstall SSL 4.0.2 does not install there. Such servers can only keep AutoInstall SSL 3.x, which gets no further updates. Update cPanel first; then install 4.0.2 and the 3.x orders move by themselves.
+AutoInstall SSL 4.1.0 does not install there. Such servers can only keep AutoInstall SSL 3.x, which gets no further updates. Update cPanel first; then install 4.1.0 and the 3.x orders move by themselves.
 
 ## Tried on
 

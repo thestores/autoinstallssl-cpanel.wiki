@@ -16,7 +16,7 @@ AutoInstall SSL works with certificates sold through **TheSSLStore** and **GoGet
 | [Reseller API credentials](Reseller-API-Credentials) in WHM | Needed: your Partner Code and API key | Not needed: the token works on its own |
 | [Test mode](Settings) | Tokens are checked against the TheSSLStore sandbox (save the sandbox credentials too) | No effect: GoGetSSL tokens always use the live service |
 | Product rules (for example a wildcard main name) | Read once a day from your product list | Taken from the order the token stands for |
-| Organisation form for OV / EV in cPanel | Yes | Not yet: the order does not tell the plugin its validation type |
+| Organisation form for OV / EV in cPanel | Yes | Yes (since 4.1.0) |
 | [ACME subscriptions](AutoSSL-with-an-ACME-Subscription) | Yes (tried with RapidSSL Plan & Automate) | Yes (tried with Sectigo ACME) |
 | WHMCS module that sells the certificate and shows the token | [TheSSLStore Plugin for WHMCS](https://github.com/thestores/whmcs/wiki) | [GoGetSSL Module for WHMCS](https://github.com/gogetssl/whmcs/wiki) |
 

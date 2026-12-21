@@ -17,8 +17,8 @@ They stay installed until they end; only the automatic replacement stops. See [U
 **Can I hide the plugin from some packages?**
 Yes, with the feature *AutoInstall SSL* in Feature Manager. Existing certificates keep being replaced. See [Who Can Use It](Who-Can-Use-It).
 
-**Will 3.x servers update to 4.0.2 by themselves?**
-No. 3.x has no working self-update, so you install 4.0.2 once by hand. The orders move by themselves. See [Moving from AutoInstall SSL 3.x](Moving-from-AutoInstall-SSL-3.x).
+**Will 3.x servers update to 4.1.0 by themselves?**
+No. 3.x has no working self-update, so you install 4.1.0 once by hand. The orders move by themselves. See [Moving from AutoInstall SSL 3.x](Moving-from-AutoInstall-SSL-3.x).
 
 **Can I test without buying certificates?**
 Yes. Use a test token from your provider; where your provider has a sandbox, switch on Test mode and save the sandbox credentials. See [Quick Start](Quick-Start) and [Supported Providers](Supported-Providers).
