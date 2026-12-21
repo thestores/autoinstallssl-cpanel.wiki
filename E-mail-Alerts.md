@@ -15,6 +15,9 @@ The same things are listed under **Needs your attention** at the top of the acco
 
 ## Where they go
 
+![E-mail alerts in cPanel](https://raw.githubusercontent.com/wiki/thestores/autoinstallssl-cpanel/images/cpanel-alerts.png)
+*The customer chooses whether alert e-mails are sent and to which address.*
+
 To the contact address of the cPanel account (*Contact Information*). They are sent from the account's own address on the server, with the name from your [branding](Branding).
 
 Each customer can, under **E-mail alerts** on the certificates page, send them to another address or switch them off for their account.

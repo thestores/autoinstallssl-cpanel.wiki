@@ -2,6 +2,9 @@
 
 ## The Logs page
 
+![WHM Logs page](https://raw.githubusercontent.com/wiki/thestores/autoinstallssl-cpanel/images/whm-logs.png)
+*Every call with its result, time and trace ID; filter by account or problems, or download the list for support.*
+
 **WHM > Plugins > AutoInstall SSL > Logs** lists every call to the SSL provider and every noted problem, per account, newest first:
 
 - time and account;

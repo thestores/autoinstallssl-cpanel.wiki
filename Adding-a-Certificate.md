@@ -2,6 +2,12 @@
 
 ## Step by step
 
+![Step 1: paste the token](https://raw.githubusercontent.com/wiki/thestores/autoinstallssl-cpanel/images/cpanel-add.png)
+*Step 1: the customer pastes the token.*
+
+![Step 2: choose what to protect](https://raw.githubusercontent.com/wiki/thestores/autoinstallssl-cpanel/images/cpanel-configure.png)
+*Step 2: the website, the contact and how to prove the domain. "Automatic" fits most websites.*
+
 1. In cPanel open **Security > AutoInstall SSL**.
 2. Choose **Add certificate** and paste the token from your hosting provider.
 3. Choose the domain the certificate should protect.

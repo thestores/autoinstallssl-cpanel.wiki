@@ -27,6 +27,9 @@ That is all. The private key is created in your cPanel account, the order is pla
 
 ## Good to know
 
+![Activity in cPanel](https://raw.githubusercontent.com/wiki/thestores/autoinstallssl-cpanel/images/cpanel-activity.png)
+*Activity: what was done for the account's certificates, newest first. "Only problems" shows what needs a look.*
+
 - The pages and e-mails are in the language you chose in cPanel (*Preferences > Change Language*), when the plugin has it: English and French for now.
 - If you install another certificate on the website yourself, it is left alone.
 - AutoSSL, cPanel's free certificates, leaves your certificate alone while it is valid.

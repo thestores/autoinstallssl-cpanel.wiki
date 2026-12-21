@@ -23,6 +23,9 @@ An order that could not move is tried again once a day. The WHM overview says ho
 
 ## The Move from 3.x page
 
+![Move from AutoInstall SSL 3.x](https://raw.githubusercontent.com/wiki/thestores/autoinstallssl-cpanel/images/whm-migrate.png)
+*The Move from 3.x page after the move: every 3.x order moved, and 3.x's files deleted.*
+
 **WHM > Plugins > AutoInstall SSL > Move from 3.x** shows every 3.x order in every account and what happened to it.
 
 - **Look for orders** changes nothing: it lists the orders and whether each can move.

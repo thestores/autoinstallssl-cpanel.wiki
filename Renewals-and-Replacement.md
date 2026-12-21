@@ -13,6 +13,9 @@ Certificates today last much shorter than the orders behind them (a multi-year o
 
 ## Replacement
 
+![Replace this certificate now](https://raw.githubusercontent.com/wiki/thestores/autoinstallssl-cpanel/images/cpanel-reissue.png)
+*"Replace now" explains what happens before anything changes. Usually not needed: replacement is automatic.*
+
 For as long as the order runs, the plugin replaces the certificate when a third of its lifetime is left, but never earlier than 30 days before it ends. It makes a new key, asks for a new certificate for the same names, proves the domain and installs the new certificate. The website keeps the current one until the new one is in place.
 
 - The certificate that ends within 3 days of the order's end is the order's last one: a replacement cannot give a longer one, so the plugin does not ask.
@@ -20,6 +23,9 @@ For as long as the order runs, the plugin replaces the certificate when a third 
 - The customer can also use **Replace now** at any time ([The Certificate Page](The-Certificate-Page)).
 
 ## Renewal
+
+![Paste the new token](https://raw.githubusercontent.com/wiki/thestores/autoinstallssl-cpanel/images/cpanel-renew.png)
+*After a renewal the customer pastes the new token on the certificate's page; the form is filled in the way the certificate is set up now.*
 
 The customer is told 30, 14 and 7 days before the order ends, more urgently each time, on the certificate page, under **Needs your attention** and by e-mail, with your renewal link ([Branding](Branding)).
 

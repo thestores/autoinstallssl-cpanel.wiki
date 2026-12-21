@@ -4,6 +4,9 @@ Before a certificate is issued, the certificate authority checks that the domain
 
 ## The three ways
 
+![Prove a name another way](https://raw.githubusercontent.com/wiki/thestores/autoinstallssl-cpanel/images/cpanel-proof.png)
+*"Prove this name another way": a file on the website, a DNS record or an approval e-mail to one of the addresses the authority accepts.*
+
 ### File
 
 A small file is placed in the website's folder under `/.well-known/pki-validation/`. The certificate authority reads it over plain HTTP. cPanel's HTTPS redirect leaves this folder on HTTP, so it works with the redirect on. The file is removed after the certificate is issued.
@@ -24,6 +27,9 @@ Wildcard names are always proven this way.
 When a DNS record is not confirmed in time, the plugin changes that name to an approval e-mail to `admin@` the domain, once per name: after 8 hours for a normal name and 65 minutes for a wildcard (your hosting provider can change both). The customer is told by e-mail and on the page. Open the e-mail and approve.
 
 ## On the page of a waiting certificate
+
+![A certificate waiting for validation](https://raw.githubusercontent.com/wiki/thestores/autoinstallssl-cpanel/images/cpanel-waiting.png)
+*A certificate in progress: each name shows whether it is proven, and "Check again" asks the authority to look now. For OV and EV the organisation check is shown too.*
 
 Each name shows whether it is proven and how. For a name that waits you can:
 
