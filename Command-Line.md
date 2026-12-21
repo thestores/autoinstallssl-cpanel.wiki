@@ -27,7 +27,7 @@ As root:
 
 | Command | What it does |
 |---------|--------------|
-| `$P $B/scheduler.php` | run every account's job now (what cron does every 10 minutes) |
+| `$P $B/scheduler.php` | run every account's job now (what cron does every 5 minutes) |
 | `$P $B/update.php status` | installed version, last check, last update |
 | `$P $B/update.php check` | look for a new version |
 | `$P $B/update.php install` | install the new version |

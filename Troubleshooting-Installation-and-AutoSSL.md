@@ -2,7 +2,7 @@
 
 ## Issued, but not installed
 
-- **Ready to install** is normal for up to ten minutes: the next run installs it. **Install now** on the certificate page does it at once.
+- **Ready to install** is normal for up to five minutes: the next run installs it. **Install now** on the certificate page does it at once.
 - **The private key is not on this server.** The certificate was made with a key that is not in the account's SSL storage (for example after a reissue somewhere else). Upload the key in cPanel (*SSL/TLS > Private Keys*), then choose **I uploaded the key, look again**, or **Take over here** for a new certificate.
 - **The install failed.** The page shows cPanel's message. The certificate that was there before is put back, and the plugin tries again after an hour.
 

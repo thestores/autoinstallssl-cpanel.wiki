@@ -1,6 +1,6 @@
 # Account and Domain Changes
 
-cPanel hooks tell the plugin at once when an account is removed, renamed, restored or transferred, and when a domain is removed. The background job catches anything else within ten minutes.
+cPanel hooks tell the plugin at once when an account is removed, renamed, restored or transferred, and when a domain is removed. The background job catches anything else within five minutes.
 
 | What happens | What the plugin does |
 |--------------|----------------------|

@@ -21,7 +21,7 @@ Most DV certificates go from token to installed in a few minutes. The customer c
 | Part | Runs as | Does |
 |------|---------|------|
 | The customer pages in cPanel | the cPanel account | the token, the form, the certificate page, downloads |
-| The background job (every 10 minutes) | each cPanel account, one after the other | checks orders, places proofs, installs, replaces, sends alerts |
+| The background job (every 5 minutes) | each cPanel account, one after the other | checks orders, places proofs, installs, replaces, sends alerts |
 | The relay | root | makes the calls that need your reseller API credentials, after checking the token belongs to the order |
 | The WHM pages | root | overview, logs, settings, updates, move from 3.x |
 

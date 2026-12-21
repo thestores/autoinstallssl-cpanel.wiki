@@ -17,7 +17,7 @@
 
 ## Buttons
 
-- **Check all accounts now**: starts the background run at once instead of waiting up to ten minutes.
+- **Check all accounts now**: starts the background run at once instead of waiting up to five minutes.
 - **Download diagnostics**: one text file for support. See [Logs and Diagnostics](Logs-and-Diagnostics).
 - **Logs**, **Settings**, **Updates**, **Move from 3.x**: the other WHM pages.
 

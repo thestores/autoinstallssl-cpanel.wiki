@@ -7,12 +7,12 @@ Install, connect and test AutoInstall SSL in about 15 minutes. You need root SSH
 As root on the server:
 
 ```
-cd /root && curl -fsSO https://ggssl.com/cdn/releases/cpanel-unified/4.1.0/autoinstallssl-cpanel-4.1.0.zip
-mkdir autoinstallssl-4.1.0 && cd autoinstallssl-4.1.0 && unzip -q ../autoinstallssl-cpanel-4.1.0.zip
+cd /root && curl -fsSO https://ggssl.com/cdn/releases/cpanel-unified/4.1.1/autoinstallssl-cpanel-4.1.1.zip
+mkdir autoinstallssl-4.1.1 && cd autoinstallssl-4.1.1 && unzip -q ../autoinstallssl-cpanel-4.1.1.zip
 bash packaging/install.sh
 ```
 
-The script prints `Installed version 4.1.0.` at the end. Details: [Installation](Installation).
+The script prints `Installed version 4.1.1.` at the end. Details: [Installation](Installation).
 
 > **Running AutoInstall SSL 3.x?** The same command replaces it and moves its orders by itself. Read [Moving from AutoInstall SSL 3.x](Moving-from-AutoInstall-SSL-3.x) first.
 

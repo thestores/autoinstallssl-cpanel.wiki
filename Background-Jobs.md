@@ -4,7 +4,7 @@ Everything that happens without the customer runs from one cron file, `/etc/cron
 
 | Job | When | What it does |
 |-----|------|--------------|
-| **Scheduler** (`bin/scheduler.php`) | every 10 minutes | runs each account's job, one account after the other |
+| **Scheduler** (`bin/scheduler.php`) | every 5 minutes | runs each account's job, one account after the other |
 | **Update check** (`bin/update.php check --auto`) | once a day, at a random time at night | looks for a new version; installs it if automatic installs are on |
 | **Move from 3.x** (`bin/migrate.php auto`) | once a day, at a random time at night | moves 3.x orders that could not move yet, then deletes 3.x's files when the move is over; does nothing on a server that never had 3.x |
 
@@ -12,7 +12,7 @@ Everything that happens without the customer runs from one cron file, `/etc/cron
 
 For each account that has certificates, the scheduler starts the job **as that account** (never as root). The job:
 
-- looks at waiting orders (every 15 minutes), places and cleans up validation files and DNS records, and asks the certificate authority to check;
+- looks at waiting orders at every run, places and cleans up validation files and DNS records, and asks the certificate authority to check;
 - installs issued certificates, and tries a failed install again after an hour;
 - replaces certificates before they end, and backs off after failures (1, 4, 12, 24 hours);
 - looks once a day at issued certificates, to notice a cancelled order or a certificate replaced somewhere else;

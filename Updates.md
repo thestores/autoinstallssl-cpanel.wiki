@@ -48,4 +48,4 @@ As root:
 
 ## Coming from 3.x
 
-AutoInstall SSL 3.x has no working self-update, so the first install of 4.1.0 is done by hand. From then on, updates come through WHM.
+AutoInstall SSL 3.x has no working self-update, so the first install of 4.1.1 is done by hand. From then on, updates come through WHM.
