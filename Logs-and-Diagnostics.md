@@ -2,7 +2,7 @@
 
 ## The Logs page
 
-**WHM > Plugins > AutoInstall SSL > Logs** lists every call to TheSSLStore and every noted problem, per account, newest first:
+**WHM > Plugins > AutoInstall SSL > Logs** lists every call to the SSL provider and every noted problem, per account, newest first:
 
 - time and account;
 - what was done (for example "order status", "complete order", "install");
@@ -17,7 +17,7 @@ Customers see their own part of it under **Activity** in cPanel.
 
 ## Download diagnostics
 
-**Download diagnostics** on the overview gives one text file to send to support. It holds:
+In WHM open **Plugins > AutoInstall SSL** and, on the overview page, choose **Download diagnostics**. Your browser saves one text file to send to support (apisupport@thesslstore.com). It holds:
 
 - plugin, cPanel, PHP and system versions;
 - whether the scheduler is in place and when it last ran;

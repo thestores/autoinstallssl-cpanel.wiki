@@ -4,13 +4,13 @@ How AutoInstall SSL keeps keys, tokens and your reseller credentials safe on a s
 
 ## Private keys
 
-- Created in the customer's own cPanel SSL storage, through cPanel, as the account. They never leave the server and are never sent to TheSSLStore: only the certificate request (CSR) is.
+- Created in the customer's own cPanel SSL storage, through cPanel, as the account. They never leave the server and are never sent to the SSL provider: only the certificate request (CSR) is.
 - The plugin keeps no copy. Downloads of the key happen only when the customer asks, from their own account, with a warning.
 
 ## Your reseller credentials
 
 - Stored for root only (`/var/cpanel/autoinstallssl/credentials.json`, mode 0600), never shown again, never logged, never on a command line.
-- A cPanel account never sees them and never calls TheSSLStore with them. Its pages and background job hand each call to the **relay**, a small root service (UAPI `AutoInstallSsl::gateway`, then a cPanel admin binary, then `bin/relay.php`). The relay:
+- A cPanel account never sees them and never calls the SSL provider with them. Its pages and background job hand each call to the **relay**, a small root service (UAPI `AutoInstallSsl::gateway`, then a cPanel admin binary, then `bin/relay.php`). The relay:
   - checks that the customer's token belongs to the order before anything else;
   - allows only the plugin's own calls, and only on that one order;
   - takes your cost and prices out of every answer;
@@ -42,4 +42,4 @@ How AutoInstall SSL keeps keys, tokens and your reseller credentials safe on a s
 
 ## Reporting a security problem
 
-Write to TheSSLStore support (support@thesslstore.com) with "Security" in the subject, and do not post details publicly.
+Write to apisupport@thesslstore.com with "Security" in the subject, and do not post details publicly.

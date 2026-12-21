@@ -8,7 +8,7 @@ The cPanel pages and the alert e-mails follow the language each account chose in
 | French | complete |
 | any other | shown in English |
 
-The WHM pages, the logs and the command line stay in English. Messages TheSSLStore or the certificate authority send back (shown in the activity list) are shown as they came.
+The WHM pages, the logs and the command line stay in English. Messages the SSL provider or the certificate authority send back (shown in the activity list) are shown as they came.
 
 ## How translations work
 

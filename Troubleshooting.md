@@ -11,5 +11,5 @@ Start with the [WHM overview](WHM-Overview): warnings at the top and the line un
 ## Before you contact support
 
 1. Note the **trace ID** of the problem (Logs page, or the code under *Activity* in cPanel).
-2. Choose **Download diagnostics** on the WHM overview. The file holds no tokens, keys or credentials.
-3. Write to TheSSLStore support (support@thesslstore.com, phone 727-388-4240) with both.
+2. In WHM open **Plugins > AutoInstall SSL** and, on the overview page, choose **Download diagnostics**. Your browser saves one text file; it holds no tokens, keys or credentials.
+3. Write to apisupport@thesslstore.com with both.

@@ -3,10 +3,10 @@
 ## For hosting providers
 
 **Do I need WHMCS?**
-No. Any billing system works, as long as the customer gets the token of their TheSSLStore order. With WHMCS, the [TheSSLStore Plugin for WHMCS](https://github.com/thestores/whmcs/wiki) handles the sale; the token is on the service's admin tab as "Certificate Token".
+No. Any billing system works, as long as the customer gets the token of their order. With WHMCS, your provider's WHMCS module handles the sale and shows the token with the service (see [Supported Providers](Supported-Providers)).
 
 **Can a customer see my prices?**
-No. Every call goes through the relay on your server, which takes your cost and prices out of every answer. See [Security](Security).
+No. No page shows what you paid, prices are kept out of every log, and calls that use your reseller API credentials go through the relay on your server, which takes your cost and prices out of every answer. See [Security](Security).
 
 **Does it replace AutoSSL?**
 No. AutoSSL keeps issuing free certificates where no paid certificate is installed, and leaves the paid ones alone. With an ACME subscription you can also make AutoSSL itself issue paid certificates ([AutoSSL with an ACME Subscription](AutoSSL-with-an-ACME-Subscription)).
@@ -21,10 +21,10 @@ Yes, with the feature *AutoInstall SSL* in Feature Manager. Existing certificate
 No. 3.x has no working self-update, so you install 4.0.2 once by hand. The orders move by themselves. See [Moving from AutoInstall SSL 3.x](Moving-from-AutoInstall-SSL-3.x).
 
 **Can I test without buying certificates?**
-Yes. Switch on Test mode, save your sandbox credentials and use a sandbox token. See [Quick Start](Quick-Start).
+Yes. Use a test token from your provider; where your provider has a sandbox, switch on Test mode and save the sandbox credentials. See [Quick Start](Quick-Start) and [Supported Providers](Supported-Providers).
 
 **Which certificates work?**
-DV, OV and EV SSL certificates of DigiCert, Sectigo, GeoTrust, Thawte and RapidSSL from TheSSLStore: single-name, multi-name and wildcard.
+DV, OV and EV SSL certificates of DigiCert, Sectigo, GeoTrust, Thawte and RapidSSL: single-name, multi-name and wildcard. See [Supported Providers](Supported-Providers).
 
 ## For website owners
 

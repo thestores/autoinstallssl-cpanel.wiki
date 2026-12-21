@@ -48,6 +48,6 @@ See [Domain Validation](Domain-Validation).
 
 ## Test mode
 
-Tokens are checked against the TheSSLStore sandbox; certificates are not trusted by browsers. For trying the plugin out only. Keep it off on a server with real customers.
+Tokens that have a test environment are checked against it (see [Supported Providers](Supported-Providers)); certificates are not trusted by browsers. For trying the plugin out only. Keep it off on a server with real customers.
 
 Settings are kept in `/var/cpanel/autoinstallssl/config.json` (readable by the accounts, holds no secrets). Credentials and the ACME HMAC key are kept separately, for root only.

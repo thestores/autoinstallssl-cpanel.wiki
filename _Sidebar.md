@@ -2,6 +2,7 @@
 
 **Start here**
 - [About AutoInstall SSL](About-AutoInstall-SSL)
+- [Supported Providers](Supported-Providers)
 - [How It Works](How-It-Works)
 - [Quick Start](Quick-Start)
 - [Go-Live Checklist](Go-Live-Checklist)

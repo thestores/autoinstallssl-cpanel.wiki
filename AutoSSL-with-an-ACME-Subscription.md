@@ -9,7 +9,7 @@ Works with:
 
 ## How to set it up
 
-1. In your TheSSLStore partner account, open the subscription and copy the **ACME server address**, the **EAB key ID** and the **EAB HMAC key**.
+1. In your SSL provider's partner account, open the subscription and copy the **ACME server address**, the **EAB key ID** and the **EAB HMAC key**.
 2. In WHM open **Plugins > AutoInstall SSL > Settings > ACME subscription for AutoSSL**, enter the three values and choose **Save and check the address**. The address is tried at once.
 3. In WHM open **SSL/TLS > Manage AutoSSL > Providers**, choose **AutoInstall SSL (ACME)**, accept the certificate authority's terms (Sectigo: Certificate Subscriber Agreement; DigiCert: Master Services Agreement) and save. WHM registers the ACME account with the subscription.
 4. AutoSSL runs every 3 hours, or at once with **Run AutoSSL For All Users** or per user under **Manage Users**.

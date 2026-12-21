@@ -7,7 +7,7 @@ Before your customers use AutoInstall SSL, check each line.
 - [ ] cPanel & WHM 134 LTS or newer; cPanel's own PHP is 8.4 or newer for signed updates ([Requirements](Requirements)).
 - [ ] `bin/sslplugin.php version` prints 4.0.x ([Command Line](Command-Line)).
 - [ ] The WHM overview shows no warning about the cron entry or about runs that did not finish ([WHM Overview](WHM-Overview)).
-- [ ] The server can reach TheSSLStore over HTTPS (outgoing port 443).
+- [ ] The server can reach your SSL provider over HTTPS (outgoing port 443).
 
 ## Credentials and mode
 
@@ -17,7 +17,7 @@ Before your customers use AutoInstall SSL, check each line.
 ## Customers
 
 - [ ] The feature **AutoInstall SSL** is on in the feature lists of the packages that should have it ([Who Can Use It](Who-Can-Use-It)).
-- [ ] You know how the customer gets the token: shown in your client area, or sent by e-mail (with the TheSSLStore Plugin for WHMCS it is on the service's admin tab as "Certificate Token").
+- [ ] You know how the customer gets the token: shown in your client area, or sent by e-mail (your WHMCS module shows it with the service).
 - [ ] Your brand name or logo, accent colour, support page and renewal page are set ([Branding](Branding)).
 - [ ] E-mail alerts are on, and a copy address is set if your support team wants to see them ([E-mail Alerts](E-mail-Alerts)).
 - [ ] Your customers know where to find it: point them to the [Customer Guide](Customer-Guide).

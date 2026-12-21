@@ -29,7 +29,7 @@ What AutoInstall SSL for cPanel has been tried on. "Tried" means walked through 
 | DNS proof on a zone this server answers for | Tried |
 | Approval e-mail fallback, change of proof method | Tried |
 | Wildcard and multi-name (SAN) orders | Tried |
-| OV / EV organisation details | Tried (organisation check status read from TheSSLStore where the CA reports it) |
+| OV / EV organisation details | Tried (organisation check status read from the SSL provider where the CA reports it) |
 | Replace now, add a name on reissue, takeover | Tried |
 | Renewal with a new token | Tried |
 | Cancelled order: one e-mail | Tried |

@@ -4,18 +4,18 @@ AutoInstall SSL lets hosting customers set up paid SSL certificates without tech
 
 ## Who it is for
 
-- **Hosting providers** with cPanel & WHM servers who sell SSL certificates through a TheSSLStore partner account, for example from WHMCS with the [TheSSLStore Plugin for WHMCS](https://github.com/thestores/whmcs/wiki).
+- **Hosting providers** with cPanel & WHM servers who sell SSL certificates through a **TheSSLStore** or **GoGetSSL** partner account (or both), for example from WHMCS with the [TheSSLStore Plugin for WHMCS](https://github.com/thestores/whmcs/wiki) or the [GoGetSSL Module for WHMCS](https://github.com/gogetssl/whmcs/wiki).
 - **Their customers**, the website owners, who want a trusted certificate on their website without generating a CSR, copying files or waiting for e-mails.
 
 ## What a token is
 
-When you sell a certificate, TheSSLStore creates the order and gives it a **token**: a long code that stands for that one order. You give it to the customer, for example on their service page or in an e-mail (in the TheSSLStore Plugin for WHMCS it is on the service's admin tab as "Certificate Token"). The token is all the customer needs in cPanel. It says which certificate was bought, how many names it may cover and how long the order runs.
+When you sell a certificate, your provider creates the order and gives it a **token**: a long code that stands for that one order. You give it to the customer, for example on their service page or in an e-mail (your WHMCS module shows it with the service). The token is all the customer needs in cPanel. It says which certificate was bought, how many names it may cover and how long the order runs.
 
-The token only works together with your **reseller API credentials**, which you save once in WHM. Your server makes every call to TheSSLStore with them, so the customer can never see your prices or touch another order. See [Reseller API Credentials](Reseller-API-Credentials).
+A TheSSLStore token works together with your **reseller API credentials**, which you save once in WHM; a GoGetSSL token works on its own. Either way the customer can never see your prices or touch another order. See [Supported Providers](Supported-Providers) and [Reseller API Credentials](Reseller-API-Credentials).
 
 ## The certificate authorities
 
-TheSSLStore sells certificates of DigiCert, Sectigo, GeoTrust, Thawte and RapidSSL. AutoInstall SSL works with their domain-validated (DV), organisation-validated (OV) and extended-validation (EV) SSL certificates, single-name, multi-name (SAN) and wildcard.
+TheSSLStore and GoGetSSL sell certificates of DigiCert, Sectigo, GeoTrust, Thawte and RapidSSL. AutoInstall SSL works with their domain-validated (DV), organisation-validated (OV) and extended-validation (EV) SSL certificates, single-name, multi-name (SAN) and wildcard.
 
 ## One plugin per panel
 

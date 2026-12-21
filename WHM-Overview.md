@@ -36,4 +36,4 @@
 
 Account, domain (and how many more names), status, when the certificate ends (and when its order ends, if that comes first), and when the plugin last looked. A line under the row explains a problem or a decision. Statuses are explained in [Certificate Statuses](Certificate-Statuses).
 
-The overview reads what the background job saved; it never calls TheSSLStore itself.
+The overview reads what the background job saved; it never calls the SSL provider itself.

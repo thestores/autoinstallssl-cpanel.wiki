@@ -9,7 +9,7 @@
 | This token was not accepted | A typo, or a token of the other environment: sandbox tokens work only in Test mode, live tokens only with Test mode off. |
 | This token is already used for another certificate | The token is on the list already, maybe in another account on this server. |
 | This token can no longer be used / This certificate order was cancelled or has ended | The order ended or was cancelled. A new token is needed. |
-| The token could not be checked right now | TheSSLStore could not be reached. Try again later. |
+| The token could not be checked right now | The SSL provider could not be reached. Try again later. |
 | Too many wrong tokens. Please try again later. | After 30 wrong tokens in an hour the account is blocked for the rest of that hour. |
 
 ## The order waits for validation
