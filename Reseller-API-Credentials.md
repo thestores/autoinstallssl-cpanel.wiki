@@ -32,4 +32,4 @@ With the credentials, the server also reads your product list once a day. The or
 
 ## Coming from 3.x
 
-AutoInstall SSL 3.8.x kept your credentials encrypted. The install takes them over by itself when no pair is saved yet for that mode; credentials you saved in 4.0.0 are never replaced. See [Moving from AutoInstall SSL 3.x](Moving-from-AutoInstall-SSL-3.x).
+AutoInstall SSL 3.8.x kept your credentials encrypted. The install takes them over by itself when no pair is saved yet for that mode; credentials you saved in 4.x are never replaced. See [Moving from AutoInstall SSL 3.x](Moving-from-AutoInstall-SSL-3.x).

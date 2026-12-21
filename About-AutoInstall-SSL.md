@@ -30,6 +30,6 @@ AutoInstall SSL exists for three hosting panels. They share the same core and be
 ## Version history in short
 
 - **3.x** was the first AutoInstall SSL for cPanel. It stops at 3.8.1 and gets no further updates.
-- **4.0.0** is a new plugin, written from scratch, that continues the version line. It installs in place of 3.x, takes over its settings and orders, and deletes what 3.x left behind once everything has moved. See [Moving from AutoInstall SSL 3.x](Moving-from-AutoInstall-SSL-3.x).
+- **4.x** (first release 4.0.2; 4.0.0 and 4.0.1 were not released) is a new plugin, written from scratch, that continues the version line. It installs in place of 3.x, takes over its settings and orders, and deletes what 3.x left behind once everything has moved. See [Moving from AutoInstall SSL 3.x](Moving-from-AutoInstall-SSL-3.x).
 
 More about the brand: [autoinstallssl.com](https://autoinstallssl.com/).

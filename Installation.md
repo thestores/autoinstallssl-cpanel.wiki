@@ -8,8 +8,8 @@ Installing takes a few minutes and one command as root. Check the [Requirements]
 2. Download and unpack the signed release package:
 
    ```
-   cd /root && curl -fsSO https://ggssl.com/cdn/releases/cpanel-unified/4.0.0/autoinstallssl-cpanel-4.0.0.zip
-   mkdir autoinstallssl-4.0.0 && cd autoinstallssl-4.0.0 && unzip -q ../autoinstallssl-cpanel-4.0.0.zip
+   cd /root && curl -fsSO https://ggssl.com/cdn/releases/cpanel-unified/4.0.2/autoinstallssl-cpanel-4.0.2.zip
+   mkdir autoinstallssl-4.0.2 && cd autoinstallssl-4.0.2 && unzip -q ../autoinstallssl-cpanel-4.0.2.zip
    ```
 
 3. Run the install script:
@@ -18,7 +18,7 @@ Installing takes a few minutes and one command as root. Check the [Requirements]
    bash packaging/install.sh
    ```
 
-The script prints each step and ends with `Installed version 4.0.0.`
+The script prints each step and ends with `Installed version 4.0.2.`
 
 > **Watch out** On a server with AutoInstall SSL 3.x, the script replaces 3.x in place and starts moving its orders in the background. Read [Moving from AutoInstall SSL 3.x](Moving-from-AutoInstall-SSL-3.x) first.
 

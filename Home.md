@@ -4,7 +4,7 @@ Let your hosting customers set up a paid SSL certificate in cPanel by pasting on
 
 AutoInstall SSL is a cPanel & WHM plugin. You sell a certificate from your TheSSLStore partner account, and your customer gets a **token**. In cPanel the customer pastes the token and picks the website. The plugin does the rest: it creates the private key on your server, places the order, proves the domain to the certificate authority, installs the certificate and replaces it before it ends. Nobody copies a CSR, a key or a certificate by hand.
 
-**Version:** 4.0.0, the next version after AutoInstall SSL 3.8.1. It installs over 3.x and moves its orders by itself (see [Moving from AutoInstall SSL 3.x](Moving-from-AutoInstall-SSL-3.x)).
+**Version:** 4.0.2, the next version after AutoInstall SSL 3.8.1. It installs over 3.x and moves its orders by itself (see [Moving from AutoInstall SSL 3.x](Moving-from-AutoInstall-SSL-3.x)).
 **Requires:** cPanel & WHM 134 LTS or newer on Linux ([Requirements](Requirements)).
 
 ![The customer's certificate list in cPanel](https://raw.githubusercontent.com/wiki/thestores/autoinstallssl-cpanel/images/cpanel-certificates.png)
