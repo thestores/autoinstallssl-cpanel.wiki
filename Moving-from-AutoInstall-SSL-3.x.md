@@ -1,8 +1,8 @@
 # Moving from AutoInstall SSL 3.x
 
-AutoInstall SSL 4.1.1 is the next version after 3.8.1. It has the same plugin ID (`autoinstallssl`), so it installs **in place of** 3.x; the two cannot run side by side. 3.x gets no further updates.
+AutoInstall SSL 4.1.2 is the next version after 3.8.1. It has the same plugin ID (`autoinstallssl`), so it installs **in place of** 3.x; the two cannot run side by side. 3.x gets no further updates.
 
-You install 4.1.1 once with the [installation](Installation) command. Everything else happens by itself: 3.x is removed, its settings and orders move, and the certificates on your customers' websites stay exactly as they are.
+You install 4.1.2 once with the [installation](Installation) command. Everything else happens by itself: 3.x is removed, its settings and orders move, and the certificates on your customers' websites stay exactly as they are.
 
 ## What the install does
 
@@ -45,7 +45,7 @@ Orders that are not moved, with the reason on the page:
 
 ### Orders 3.x kept no token for
 
-Some older 3.x orders have no saved token. 4.1.1 reads it by the order number with your reseller API credentials. Because a customer could edit the 3.x list, the token is used only when the order's domain belongs to that account **and** its website on this server already serves that order's certificate. Such an order is taken over as it is, never installed anew. Otherwise the page says why, and the customer adds the token on the AutoInstall SSL page.
+Some older 3.x orders have no saved token. 4.1.2 reads it by the order number with your reseller API credentials. Because a customer could edit the 3.x list, the token is used only when the order's domain belongs to that account **and** its website on this server already serves that order's certificate. Such an order is taken over as it is, never installed anew. Otherwise the page says why, and the customer adds the token on the AutoInstall SSL page.
 
 ## When the move is over: 3.x's files are deleted
 
@@ -68,4 +68,4 @@ The move runs with each account's own rights and never at the same time as the b
 
 ## Servers older than cPanel 134
 
-4.1.1 does not install there. Update cPanel first.
+4.1.2 does not install there. Update cPanel first.
